@@ -1,0 +1,12 @@
+# Reference environment: Python 3.10
+#
+# For GPU execution, install the appropriate torch==2.1.2 CUDA wheel first.
+# The exact torch pin below will then be treated as already satisfied.
+
+torch==2.1.2
+torchdata==0.7.1
+dgl==2.1.0
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.5.1
